@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/cloudflare/cloudflare-go v0.119.0
 	github.com/jessevdk/go-flags v1.6.1
-	golang.org/x/exp v0.0.0-20261210151726-b1bff2ab1152
+	golang.org/x/exp v0.0.0-20261211212107-2c960c75c82f
 )
 
 require (
